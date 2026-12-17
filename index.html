@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="terminal">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>René León — Consultoria Financeira, BPO, Odoo ERP &amp; Sistemas</title>
+  <meta name="description" content="Portfólio, currículo e projetos em desenvolvimento de René León (Rene Leon Consultoria / RLI): BPO Financeiro, FP&A, Odoo ERP, Google Workspace, automação e engenharia minimalista.">
+  <meta name="author" content="René León Reguero">
+  <meta property="og:title" content="René León — Finanças Corporativas, ERP &amp; Engenharia Minimalista">
+  <meta property="og:description" content="BPO Financeiro, FP&A, Odoo Enterprise, Google Workspace, CLI/TUI em C &amp; Python e automação com IA.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://reneleon.com.br">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo" data-i18n="skip">Pular para o conteúdo</a>
+
+  <!-- Top Utility Bar -->
+  <header class="topbar" role="banner">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <a href="#topo" class="brand-name">RENÉ LEÓN</a>
+        <span class="brand-sep" aria-hidden="true">/</span>
+        <span class="brand-meta">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span data-i18n="topbar.location">SÃO PAULO · BR &amp; INTL</span>
+        </span>
+      </div>
+
+      <nav class="nav" aria-label="Navegação principal">
+        <a href="#projetos" data-i18n="nav.projects">Projetos</a>
+        <a href="#atuacao" data-i18n="nav.services">Atuação</a>
+        <a href="#trajetoria" data-i18n="nav.experience">Trajetória</a>
+        <a href="#stack" data-i18n="nav.stack">Stack</a>
+        <a href="#contato" data-i18n="nav.contact">Contato</a>
+      </nav>
+
+      <div class="controls" role="group" aria-label="Controles de visualização">
+        <button type="button" id="lang-toggle" class="ctrl-btn" title="Alternar idioma [L]">
+          <span class="ctrl-label">PT</span>
+        </button>
+        <button type="button" id="theme-toggle" class="ctrl-btn" title="Alternar tema Terminal / Editorial [T]">
+          <span class="ctrl-label" data-i18n="controls.themeTerminal">EDITORIAL</span>
+        </button>
+        <button type="button" id="print-btn" class="ctrl-btn ctrl-btn-accent" title="Imprimir ou salvar CV em PDF [P]">
+          <span data-i18n="controls.print">CV / PDF</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo" class="container">
+    <!-- Hero / Dossier Header -->
+    <section id="topo" class="hero section-border-bottom">
+      <div class="dossier-bar mono">
+        <span data-i18n="hero.dossier">DOSSIÊ PROFISSIONAL · RENE LEON CONSULTORIA · RLI</span>
+        <span>reneleon.com.br</span>
+      </div>
+
+      <div class="hero-split">
+        <div class="hero-content">
+          <div class="hero-main">
+            <h1 class="hero-title">René León</h1>
+            <p class="hero-subtitle" data-i18n="hero.subtitle">
+              Consultor de Negócios &amp; Finanças · BPO Financeiro, FP&amp;A, Odoo ERP &amp; Sistemas Minimalistas
+            </p>
+          </div>
+
+          <div class="hero-bio">
+            <p data-i18n="hero.bio1">
+              Atuo na interseção entre o rigor das <strong>finanças corporativas</strong> e a objetividade da <strong>engenharia de software minimalista, automação de processos e inteligência artificial</strong>. Estruturo operações financeiras enxutas, auditáveis e orientadas a decisão para pequenas e médias empresas — do documento fiscal original ao indicador gerencial.
+            </p>
+            <p data-i18n="hero.bio2">
+              Atualmente construo uma operação própria de <strong>BPO Financeiro e FP&amp;A em Odoo Enterprise</strong> (lançamento previsto para janeiro de 2027), consultoria em <strong>Google Workspace para finanças</strong> e ferramentas próprias em linha de comando e web, mantendo colaboração remota internacional em tecnologia e operações B2B.
+            </p>
+
+            <div class="hero-actions">
+              <a href="mailto:reneleonreguero@gmail.com" class="btn-primary" data-i18n="hero.ctaEmail">Entrar em contato</a>
+              <a href="#projetos" class="btn-secondary" data-i18n="hero.ctaProjects">Ver projetos</a>
+              <!-- Substitua os links abaixo pelos seus perfis públicos reais -->
+              <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="btn-link mono">GitHub ↗</a>
+              <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="btn-link mono">LinkedIn ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <figure class="portrait-frame portrait-corp">
+          <img
+            src="assets/rene-corporativo.jpg"
+            alt="René León em traje executivo em ambiente corporativo"
+            width="600"
+            height="750"
+            loading="eager"
+          >
+          <figcaption class="mono">
+            <span>FIG. 01</span>
+            <span data-i18n="fig.corp">PERFIL CORPORATIVO</span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <dl class="meta-ledger">
+        <div class="meta-row">
+          <dt data-i18n="meta.brandLabel">Frente</dt>
+          <dd>Rene Leon Consultoria / RLI</dd>
+        </div>
+        <div class="meta-row">
+          <dt data-i18n="meta.baseLabel">Base</dt>
+          <dd data-i18n="meta.baseVal">Itapecerica da Serra, SP — Brasil</dd>
+        </div>
+        <div class="meta-row">
+          <dt data-i18n="meta.focusLabel">Foco Atual</dt>
+          <dd data-i18n="meta.focusVal">BPO Financeiro · Odoo ERP · FP&amp;A · IA</dd>
+        </div>
+        <div class="meta-row">
+          <dt data-i18n="meta.langLabel">Idiomas</dt>
+          <dd data-i18n="meta.langVal">PT · ES · EN · JP (estudo) · DE (técnico)</dd>
+        </div>
+        <div class="meta-row">
+          <dt data-i18n="meta.envLabel">Ambiente</dt>
+          <dd class="mono">Debian 12/13 · CLI · Odoo · GCP</dd>
+        </div>
+        <div class="meta-row">
+          <dt data-i18n="meta.emailLabel">E-mail</dt>
+          <dd class="mono"><a href="mailto:reneleonreguero@gmail.com">reneleonreguero@gmail.com</a></dd>
+        </div>
+      </dl>
+    </section>
+
+    <!-- Section 01: Projects Ledger -->
+    <section id="projetos" class="section section-border-bottom">
+      <div class="section-head">
+        <div class="section-title-wrap">
+          <span class="section-index mono">01</span>
+          <h2 data-i18n="projects.title">Projetos em Desenvolvimento &amp; Portfólio</h2>
+        </div>
+        <p class="section-note" data-i18n="projects.note">
+          Separação explícita entre soluções publicadas, sistemas em construção ativa e iniciativas editoriais.
+        </p>
+      </div>
+
+      <div class="filter-bar" role="tablist" aria-label="Filtrar projetos por categoria">
+        <button type="button" class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">
+          <span data-i18n="filter.all">Todos</span> <span class="mono count" id="count-all">8</span>
+        </button>
+        <button type="button" class="filter-btn" data-filter="finance" role="tab" aria-selected="false">
+          <span data-i18n="filter.finance">Finanças &amp; ERP</span> <span class="mono count">2</span>
+        </button>
+        <button type="button" class="filter-btn" data-filter="engineering" role="tab" aria-selected="false">
+          <span data-i18n="filter.engineering">Engenharia &amp; IA</span> <span class="mono count">3</span>
+        </button>
+        <button type="button" class="filter-btn" data-filter="web" role="tab" aria-selected="false">
+          <span data-i18n="filter.web">Web &amp; Educação</span> <span class="mono count">3</span>
+        </button>
+      </div>
+
+      <div class="ledger-list" id="projects-list">
+        <!-- Project 01 -->
+        <article class="ledger-item" data-category="finance">
+          <div class="ledger-main">
+            <div class="ledger-col-id mono">
+              <span class="item-num">01</span>
+              <span class="badge badge-building" data-i18n="p1.status">ESTRUTURAÇÃO · 2027</span>
+            </div>
+            <div class="ledger-col-body">
+              <h3 data-i18n="p1.title">Operação BPO Financeiro &amp; FP&amp;A em Odoo Enterprise</h3>
+              <p data-i18n="p1.summary">
+                Modelo centralizado de terceirização financeira em ambiente multiempresa no Odoo Enterprise, projetado para operar sem acesso invasivo ao internet banking ou ao ERP interno do cliente.
+              </p>
+              <div class="tag-line mono">
+                <span>Odoo Enterprise</span><span>Multiempresa</span><span>DRE / DFC Diária</span><span>CNAB 240</span><span>BPMN</span>
+              </div>
+            </div>
+            <div class="ledger-col-action">
+              <button type="button" class="expand-btn mono" aria-expanded="false" data-i18n-closed="btn.details" data-i18n-open="btn.close">+ Detalhes</button>
+            </div>
+          </div>
+          <div class="ledger-details" hidden>
+            <div class="details-grid">
+              <div>
+                <h4 class="mono" data-i18n="detail.arch">ARQUITETURA &amp; ESCOPO</h4>
+                <p data-i18n="p1.detail1">
+                  Recebimento padronizado de documentos fiscais (XML), faturas e extratos; cadastro estruturado de plano de contas, centros de custo e contas analíticas; geração de remessas CNAB 240, DRE diária, DFC diária com projeção e reuniões semanais via Google Meet (com emissão opcional de NF via AvaTax).
+                </p>
+              </div>
+              <div>
+                <h4 class="mono" data-i18n="detail.stage">ESTÁGIO ATUAL</h4>
+                <p data-i18n="p1.detail2">
+                  Simulação operacional concluída em ambiente de testes; estruturação de processos, precificação e oferta comercial em andamento com meta de lançamento em janeiro de 2027.
+                </p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 02 -->
+        <article class="ledger-item" data-category="engineering">
+          <div class="ledger-main">
+            <div class="ledger-col-id mono">
+              <span class="item-num">02</span>
+              <span class="badge badge-dev" data-i18n="p2.status">EM DESENVOLVIMENTO</span>
+            </div>
+            <div class="ledger-col-body">
+              <h3 data-i18n="p2.title">Fin CLI — ERP &amp; FP&amp;A Modular em Terminal (CLI / TUI)</h3>
+              <p data-i18n="p2.summary">
+                Interface financeira orientada a terminal inspirada em terminais profissionais (Bloomberg / TUI clássica), concebida para velocidade, auditabilidade e conformidade fiscal brasileira.
+              </p>
+              <div class="tag-line mono">
+                <span>C</span><span>ncurses</span><span>SQLite</span><span>Python / Click</span><span>PostgreSQL</span><span>Odoo</span>
+              </div>
+            </div>
+            <div class="ledger-col-action">
+              <button type="button" class="expand-btn mono" aria-expanded="false" data-i18n-closed="btn.details" data-i18n-open="btn.close">+ Detalhes</button>
+            </div>
+          </div>
+          <div class="ledger-details" hidden>
+            <div class="details-grid">
+              <div>
+                <h4 class="mono" data-i18n="detail.arch">CONCEITO &amp; PROPOSTA</h4>
+                <p data-i18n="p2.detail1">
+                  Alternativa leve a interfaces web pesadas para a rotina real de analistas financeiros: consultas rápidas via teclado, estrutura de dados transparente em SQLite/PostgreSQL e potencial de integração direta com bases do Odoo.
+                </p>
+              </div>
+              <div>
+                <h4 class="mono" data-i18n="detail.stage">ESTÁGIO ATUAL</h4>
+                <p data-i18n="p2.detail2">
+                  Arquitetura modular e protótipos de interface em desenvolvimento ativo em ambiente Linux Debian.
+                </p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 03 -->
+        <article class="ledger-item" data-category="web">
+          <div class="ledger-main">
+            <div class="ledger-col-id mono">
+              <span class="item-num">03</span>
+              <span class="badge badge-live" data-i18n="p3.status">PUBLICADO</span>
+            </div>
+            <div class="ledger-col-body">
+              <h3 data-i18n="p3.title">Viza Pet Store — E-commerce com Gestão Financeira &amp; IA</h3>
+              <p data-i18n="p3.summary">
+                Loja virtual colocada no ar em Firebase Hosting integrando controle de estoque por NF-e, módulos internos de DRE e fluxo de caixa e assistente virtual baseada em Gemini.
+              </p>
+              <div class="tag-line mono">
+                <span>Firebase Hosting</span><span>NF-e</span><span>DRE &amp; Fluxo de Caixa</span><span>Gemini AI</span>
+              </div>
+            </div>
+            <div class="ledger-col-action">
+              <button type="button" class="expand-btn mono" aria-expanded="false" data-i18n-closed="btn.details" data-i18n-open="btn.close">+ Detalhes</button>
+            </div>
+          </div>
+          <div class="ledger-details" hidden>
+            <div class="details-grid">
+              <div>
+                <h4 class="mono" data-i18n="detail.arch">DIFERENCIAL TÉCNICO</h4>
+                <p data-i18n="p3.detail1">
+                  Conecta a vitrine comercial diretamente à camada financeira e de estoque (entrada via NF-e, visão de DRE e caixa), demonstrando na prática a integração entre vendas, back-office e atendimento assistido por IA.
+                </p>
+              </div>
+              <div>
+                <h4 class="mono" data-i18n="detail.stage">ESTÁGIO ATUAL</h4>
+                <p data-i18n="p3.detail2">
+                  Aplicação publicada em Firebase Hosting; disponível para demonstração técnica mediante contato.
+                </p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 04 -->
+        <article class="ledger-item" data-category="web">
+          <div class="ledger-main">
+            <div class="ledger-col-id mono">
+              <span class="item-num">04</span>
+              <span class="badge badge-dev" data-i18n="p4.status">EM DESENVOLVIMENTO</span>
+            </div>
+            <div class="ledger-col-body">
+              <h3 data-i18n="p4.title">Gaia — PWA SaaS Multi-tenant para Salões de Beleza</h3>
+              <p data-i18n="p4.summary">
+                Aplicação web progressiva multi-tenant construída sob os princípios do Material Design 3 para gestão operacional e agendamentos de salões locais em Itapecerica da Serra.
+              </p>
+              <div class="tag-line mono">
+                <span>React</span><span>TypeScript</span><span>Tailwind CSS</span><span>Vite</span><span>PWA</span><span>MD3</span>
+              </div>
+            </div>
+            <div class="ledger-col-action">
+              <button type="button" class="expand-btn mono" aria-expanded="false" data-i18n-closed="btn.details" data-i18n-open="btn.close">+ Detalhes</button>
+            </div>
+          </div>
+          <div class="ledger-details" hidden>
+            <div class="details-grid">
+              <div>
+                <h4 class="mono" data-i18n="detail.arch">ARQUITETURA</h4>
+                <p data-i18n="p4.detail1">
+                  Foco em experiência mobile limpa, carregamento rápido e separação multi-tenant para pequenos estabelecimentos que precisam de controle sem sistemas complexos.
+                </p>
+              </div>
+              <div>
+                <h4 class="mono" data-i18n="detail.stage">ESTÁGIO ATUAL</h4>
+                <p data-i18n="p4.detail2">
+                  Concepção funcional e desenvolvimento de interface/fluxos em andamento.
+                </p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 05 -->
+        <article class="ledger-item" data-category="finance">
+          <div class="ledger-main">
+            <div class="ledger-col-id mono">
+              <span class="item-num">05</span>
+              <span class="badge badge-editorial" data-i18n="p5.status">EDITORIAL &amp; LIVRO</span>
+            </div>
+            <div class="ledger-col-body">
+              <h3 data-i18n="p5.title">Departamento Financeiro na Prática com Google Workspace (Caso TUPI)</h3>
+              <p data-i18n="p5.summary">
+                Livro e série educacional progressiva que leva operações financeiras do Google Sheets ao Google Cloud utilizando a rede varejista fictícia TUPI como estudo de caso completo.
+              </p>
+              <div class="tag-line mono">
+                <span>Google Sheets</span><span>Apps Script</span><span>AppSheet</span><span>Looker Studio</span><span>BigQuery</span>
+              </div>
+            </div>
+            <div class="ledger-col-action">
+              <button type="button" class="expand-btn mono" aria-expanded="false" data-i18n-closed="btn.details" data-i18n-open="btn.close">+ Detalhes</button>
+            </div>
+          </div>
+          <div class="ledger-details" hidden>
+            <div class="details-grid">
+              <div>
+                <h4 class="mono" data-i18n="detail.arch">TRILHA DIDÁTICA</h4>
+                <p data-i18n="p5.detail1">
+                  Documenta uma evolução realista para PMEs brasileiras: planilhas auditáveis → automações em Apps Script → aplicativos internos em AppSheet → dashboards em Looker Studio → dados em escala no BigQuery e Cloud Run.
+                </p>
+              </div>
+              <div>
+                <h4 class="mono" data-i18n="detail.stage">ESTÁGIO ATUAL</h4>
+                <p data-i18n="p5.detail2">
+                  Estruturação contínua de capítulos, modelos práticos e roteiros técnicos (paralelo à série educacional sobre Odoo Financeiro).
+                </p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 06 -->
+        <article class="ledger-item" data-category="engineering">
+          <div class="ledger-main">
+            <div class="ledger-col-id mono">
+              <span class="item-num">06</span>
+              <span class="badge badge-research" data-i18n="p6.status">PESQUISA &amp; AUTOMAÇÃO</span>
+            </div>
+            <div class="ledger-col-body">
+              <h3 data-i18n="p6.title">Agentes de IA &amp; Skills Customizadas para Back-office Financeiro</h3>
+              <p data-i18n="p6.summary">
+                Fluxos de agentes supervisionados e skills especializadas para leitura de faturas, formatação financeira minimalista, preparo de tabelas para Looker Studio e apoio à conciliação.
+              </p>
+              <div class="tag-line mono">
+                <span>Vertex AI</span><span>Gemini</span><span>MCP</span><span>Codex</span><span>gws CLI</span><span>Debian VM</span>
+              </div>
+            </div>
+            <div class="ledger-col-action">
+              <button type="button" class="expand-btn mono" aria-expanded="false" data-i18n-closed="btn.details" data-i18n-open="btn.close">+ Detalhes</button>
+            </div>
+          </div>
+          <div class="ledger-details" hidden>
+            <div class="details-grid">
+              <div>
+                <h4 class="mono" data-i18n="detail.arch">ABORDAGEM</h4>
+                <p data-i18n="p6.detail1">
+                  Aplicação controlada de IA a tarefas repetitivas de ERP e controladoria — sempre com validação humana, trilha de auditoria e integração direta com Google Workspace e servidor doméstico Debian.
+                </p>
+              </div>
+              <div>
+                <h4 class="mono" data-i18n="detail.stage">ESTÁGIO ATUAL</h4>
+                <p data-i18n="p6.detail2">
+                  Skills customizadas já operacionais em fluxo interno; agentes integrados em experimentação contínua.
+                </p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 07 -->
+        <article class="ledger-item" data-category="engineering">
+          <div class="ledger-main">
+            <div class="ledger-col-id mono">
+              <span class="item-num">07</span>
+              <span class="badge badge-live" data-i18n="p7.status">PUBLICADO</span>
+            </div>
+            <div class="ledger-col-body">
+              <h3 data-i18n="p7.title">Box Breathing — Web App Single-file de Respiração Tática</h3>
+              <p data-i18n="p7.summary">
+                Utilitário minimalista em arquivo único sem dependências externas, utilizando síntese sonora nativa via Web Audio API para protocolos de respiração tática e foco.
+              </p>
+              <div class="tag-line mono">
+                <span>HTML5</span><span>Web Audio API</span><span>Single-file</span><span>Zero Dependencies</span>
+              </div>
+            </div>
+            <div class="ledger-col-action">
+              <button type="button" class="expand-btn mono" aria-expanded="false" data-i18n-closed="btn.details" data-i18n-open="btn.close">+ Detalhes</button>
+            </div>
+          </div>
+          <div class="ledger-details" hidden>
+            <div class="details-grid">
+              <div>
+                <h4 class="mono" data-i18n="detail.arch">FILOSOFIA</h4>
+                <p data-i18n="p7.detail1">
+                  Demonstração prática de engenharia enxuta: interface silenciosa, execução offline imediata e áudio sintetizado no navegador sem bibliotecas pesadas.
+                </p>
+              </div>
+              <div>
+                <h4 class="mono" data-i18n="detail.stage">ESTÁGIO ATUAL</h4>
+                <p data-i18n="p7.detail2">
+                  Concluído e em uso diário pessoal.
+                </p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 08 -->
+        <article class="ledger-item" data-category="web">
+          <div class="ledger-main">
+            <div class="ledger-col-id mono">
+              <span class="item-num">08</span>
+              <span class="badge badge-editorial" data-i18n="p8.status">CRIATIVO &amp; AUTORAL</span>
+            </div>
+            <div class="ledger-col-body">
+              <h3 data-i18n="p8.title">Produção Audiovisual para Negócios Locais &amp; Romance Techno-Thriller</h3>
+              <p data-i18n="p8.summary">
+                Frente criativa que reúne identidades visuais e vídeos promocionais com IA para empresas locais (Aji Oriental, Hórus Tec) e a escrita de um romance techno-thriller ambientado na Guerra Fria entre Havana e os EUA.
+              </p>
+              <div class="tag-line mono">
+                <span>Branding Local</span><span>Vídeo &amp; Áudio IA</span><span>Ficção Técnica</span><span>Bíblia de História</span>
+              </div>
+            </div>
+            <div class="ledger-col-action">
+              <button type="button" class="expand-btn mono" aria-expanded="false" data-i18n-closed="btn.details" data-i18n-open="btn.close">+ Detalhes</button>
+            </div>
+          </div>
+          <div class="ledger-details" hidden>
+            <div class="details-grid">
+              <div>
+                <h4 class="mono" data-i18n="detail.arch">ESCOPO</h4>
+                <p data-i18n="p8.detail1">
+                  Combina pesquisa histórica e rigor técnico (dossiê técnico e bíblia de história na obra literária) com comunicação prática e produção ágil de mídia para comércios regionais.
+                </p>
+              </div>
+              <div>
+                <h4 class="mono" data-i18n="detail.stage">ESTÁGIO ATUAL</h4>
+                <p data-i18n="p8.detail2">
+                  Projetos paralelos à atuação principal em consultoria financeira e ERP.
+                </p>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Section 02: Services / Consulting -->
+    <section id="atuacao" class="section section-border-bottom">
+      <div class="section-head">
+        <div class="section-title-wrap">
+          <span class="section-index mono">02</span>
+          <h2 data-i18n="services.title">Atuação &amp; Consultoria</h2>
+        </div>
+        <p class="section-note" data-i18n="services.note">
+          Serviços desenhados para PMEs que buscam previsibilidade financeira, processos claros e tecnologia sob controle.
+        </p>
+      </div>
+
+      <div class="spec-list">
+        <div class="spec-row">
+          <div class="spec-key">
+            <span class="mono spec-code">A1</span>
+            <h3 data-i18n="s1.title">BPO Financeiro &amp; FP&amp;A</h3>
+          </div>
+          <div class="spec-val">
+            <p data-i18n="s1.desc">
+              Terceirização estruturada de contas a pagar e receber, conciliação bancária, organização documental, plano de contas, centros de custo, remessas CNAB 240, DRE e DFC gerenciais com acompanhamento periódico — operados em arquitetura Odoo multiempresa com foco em confidencialidade e controle.
+            </p>
+          </div>
+        </div>
+
+        <div class="spec-row">
+          <div class="spec-key">
+            <span class="mono spec-code">A2</span>
+            <h3 data-i18n="s2.title">Google Workspace &amp; Padronização de Processos</h3>
+          </div>
+          <div class="spec-val">
+            <p data-i18n="s2.desc">
+              Mapeamento BPMN, Lean Office e implementação de fluxos financeiros no ecossistema Google (Sheets, Apps Script, AppSheet, Looker Studio e BigQuery) para eliminar retrabalho manual e consolidar indicadores gerenciais confiáveis.
+            </p>
+          </div>
+        </div>
+
+        <div class="spec-row">
+          <div class="spec-key">
+            <span class="mono spec-code">A3</span>
+            <h3 data-i18n="s3.title">Automação, Ferramentas Internas &amp; IA Aplicada</h3>
+          </div>
+          <div class="spec-val">
+            <p data-i18n="s3.desc">
+              Desenvolvimento de scripts, automações de documentos fiscais, integrações SQL/PostgreSQL e fluxos supervisionados com inteligência artificial (Gemini, Vertex AI, MCP) para acelerar rotinas administrativas sem inchamento tecnológico.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 03: Experience & Education -->
+    <section id="trajetoria" class="section section-border-bottom">
+      <div class="section-head">
+        <div class="section-title-wrap">
+          <span class="section-index mono">03</span>
+          <h2 data-i18n="exp.title">Trajetória Profissional &amp; Formação</h2>
+        </div>
+        <p class="section-note" data-i18n="exp.note">
+          Visão cronológica de experiências corporativas, atuação independente e base acadêmica.
+        </p>
+      </div>
+
+      <div class="timeline-list">
+        <div class="timeline-row">
+          <div class="timeline-period mono" data-i18n="e1.period">ATUAL</div>
+          <div class="timeline-body">
+            <h3 data-i18n="e1.role">Consultor Independente &amp; Fundador — Rene Leon Consultoria / RLI</h3>
+            <p class="timeline-loc mono" data-i18n="e1.loc">São Paulo, Brasil · Remoto</p>
+            <ul>
+              <li data-i18n="e1.b1">Estruturação da operação própria de BPO Financeiro e FP&amp;A em Odoo Enterprise multiempresa (lançamento jan/2027).</li>
+              <li data-i18n="e1.b2">Consultoria em padronização de processos (BPMN, Lean Office) e ecossistema Google Workspace para PMEs.</li>
+              <li data-i18n="e1.b3">Desenvolvimento de ferramentas financeiras minimalistas (Fin CLI), apps web e automações com IA.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-row">
+          <div class="timeline-period mono" data-i18n="e2.period">REMOTO · INTL</div>
+          <div class="timeline-body">
+            <h3 data-i18n="e2.role">Suporte Operacional de TI &amp; Operações B2B — Wide Evolution Systems (WES)</h3>
+            <p class="timeline-loc mono" data-i18n="e2.loc">Miami, EUA (Colaboração Remota)</p>
+            <ul>
+              <li data-i18n="e2.b1">Atendimento técnico e suporte corporativo remoto a usuários em ambiente norte-americano (Microsoft 365, RingCentral e gestão de tickets).</li>
+              <li data-i18n="e2.b2">Apoio contínuo em serviços de TI, comunicação comercial em inglês e campanhas B2B de marketing digital.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-row">
+          <div class="timeline-period mono" data-i18n="e3.period">OUT 2024 — FEV 2026</div>
+          <div class="timeline-body">
+            <h3 data-i18n="e3.role">Atuação Corporativa — Neon</h3>
+            <p class="timeline-loc mono" data-i18n="e3.loc">Setor Financeiro / Fintech · Brasil</p>
+            <ul>
+              <li data-i18n="e3.b1">Experiência corporativa recente no ecossistema de serviços financeiros digitais, fortalecendo disciplina operacional, processos estruturados e orientação a métricas.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-row">
+          <div class="timeline-period mono" data-i18n="e4.period">PRÉVIA</div>
+          <div class="timeline-body">
+            <h3 data-i18n="e4.role">Analista e Supervisor Financeiro — Setor de Reagentes Analíticos</h3>
+            <p class="timeline-loc mono" data-i18n="e4.loc">Indústria / Distribuição Técnica · Brasil</p>
+            <ul>
+              <li data-i18n="e4.b1">Execução e supervisão de rotinas financeiras completas: contas a pagar e receber, conciliação bancária, fluxo de caixa e controles internos.</li>
+              <li data-i18n="e4.b2">Diagnóstico de gargalos administrativos e organização de informações financeiras para suporte à gestão.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-row timeline-row-edu">
+          <div class="timeline-period mono" data-i18n="edu.period">FORMAÇÃO</div>
+          <div class="timeline-body">
+            <h3 data-i18n="edu.role">Graduação (Último Ano) &amp; Formação Complementar em Controladoria</h3>
+            <p class="timeline-loc mono" data-i18n="edu.loc">Base Multidisciplinar em Contabilidade, Auditoria &amp; Ciências Farmacêuticas</p>
+            <ul>
+              <li data-i18n="edu.b1">Conclusão do último ano de graduação abrangendo tecnologia farmacêutica, atenção farmacêutica hospitalar e normas brasileiras de contabilidade e auditoria.</li>
+              <li data-i18n="edu.b2">Formação complementar focada em Controladoria com aprofundamento prático em Excel e Power BI, além de estudos aplicados em Odoo ERP, SQL e engenharia de software.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 04: Technical Stack & Languages -->
+    <section id="stack" class="section section-border-bottom">
+      <div class="section-head">
+        <div class="section-title-wrap">
+          <span class="section-index mono">04</span>
+          <h2 data-i18n="stack.title">Competências, Stack &amp; Idiomas</h2>
+        </div>
+      </div>
+
+      <div class="spec-list spec-list-dense">
+        <div class="spec-row">
+          <div class="spec-key mono" data-i18n="st1.key">FINANÇAS &amp; GESTÃO</div>
+          <div class="spec-val" data-i18n="st1.val">
+            BPO Financeiro · FP&amp;A · Controladoria · Contas a Pagar &amp; Receber · Conciliação Bancária · DRE &amp; DFC Gerenciais · Plano de Contas · Centros de Custo · Contabilidade Analítica · CNAB 240 · BPMN · Lean Office
+          </div>
+        </div>
+        <div class="spec-row">
+          <div class="spec-key mono" data-i18n="st2.key">ERP &amp; ECOSSISTEMA GOOGLE</div>
+          <div class="spec-val">
+            Odoo Enterprise (Multiempresa, XML, Financeiro) · Google Workspace · Google Sheets · Apps Script · AppSheet · Looker Studio · BigQuery · Cloud Run · Firebase · Google Workspace CLI (gws) · Microsoft 365
+          </div>
+        </div>
+        <div class="spec-row">
+          <div class="spec-key mono" data-i18n="st3.key">ENGENHARIA, DADOS &amp; LINUX</div>
+          <div class="spec-val">
+            C (ncurses, SQLite) · Python (Click, psycopg2) · SQL &amp; PostgreSQL · React · TypeScript · Tailwind CSS · Vite · Debian 12/13 (CLI, tmux, nano, ranger, VMs &amp; servidor doméstico) · Git
+          </div>
+        </div>
+        <div class="spec-row">
+          <div class="spec-key mono" data-i18n="st4.key">INTELIGÊNCIA ARTIFICIAL</div>
+          <div class="spec-val">
+            Gemini API · Google AI Studio · Vertex AI Agent Builder · Model Context Protocol (MCP) · OpenAI Codex · Automação documental supervisionada · Experimentação local com LLMs
+          </div>
+        </div>
+        <div class="spec-row">
+          <div class="spec-key mono" data-i18n="st5.key">IDIOMAS</div>
+          <div class="spec-val" data-i18n="st5.val">
+            Português (Fluente) · Espanhol (Fluente) · Inglês (Profissional / em aprimoramento contínuo) · Japonês (Estudo contínuo) · Alemão (Leitura técnica) · Russo &amp; Coreano (Prática inicial)
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 05: Philosophy / Personal Note -->
+    <section id="sobre" class="section section-border-bottom">
+      <div class="section-head">
+        <div class="section-title-wrap">
+          <span class="section-index mono">05</span>
+          <h2 data-i18n="about.title">Método de Trabalho &amp; Repertório</h2>
+        </div>
+      </div>
+
+      <div class="about-layout">
+        <figure class="portrait-frame portrait-personal">
+          <img
+            src="assets/rene-editorial.jpg"
+            alt="Retrato editorial em preto e branco de René León"
+            width="480"
+            height="552"
+          >
+          <figcaption class="mono">
+            <span>FIG. 02</span>
+            <span data-i18n="fig.personal">RETRATO EDITORIAL</span>
+          </figcaption>
+        </figure>
+
+        <div class="about-copy">
+          <p data-i18n="about.p1">
+            Prefiro ferramentas sólidas, leves, auditáveis e sob controle direto. Meu fluxo de trabalho é padronizado em Linux Debian no terminal — inspirado tanto pela clareza funcional do Material Design 3 quanto pela sobriedade editorial corporativa dos anos 1960 e pela densidade objetiva de interfaces textuais clássicas como o Bloomberg Terminal e o Norton Commander.
+          </p>
+          <p data-i18n="about.p2">
+            Fora das planilhas e do terminal, cultivo disciplina física e atenção focada, estudo história da computação (Unix, MS-DOS, mainframes e distribuições Linux), toco violão com afinidade pela música cubana, cozinho pratos tradicionais como congrí e ropa vieja, e leio literatura de espionagem, estratégia e ficção especulativa.
+          </p>
+          <div class="about-colophon mono" data-i18n="about.colophon">
+            DEBIAN · TMUX · BLOOMBERG TUI · HISTÓRIA DA COMPUTAÇÃO · VIOLÃO · ESCRITA TÉCNICA &amp; FICÇÃO
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 06: Contact -->
+    <section id="contato" class="section">
+      <div class="section-head">
+        <div class="section-title-wrap">
+          <span class="section-index mono">06</span>
+          <h2 data-i18n="contact.title">Contato</h2>
+        </div>
+        <p class="section-note" data-i18n="contact.note">
+          Disponível para conversas sobre BPO Financeiro, consultoria em Odoo / Google Workspace, projetos técnicos e oportunidades corporativas no Brasil ou no exterior.
+        </p>
+      </div>
+
+      <div class="contact-ledger">
+        <div class="contact-item">
+          <span class="mono contact-label" data-i18n="contact.emailLabel">E-MAIL DIRETO</span>
+          <div class="contact-value-wrap">
+            <a href="mailto:reneleonreguero@gmail.com" class="contact-link mono">reneleonreguero@gmail.com</a>
+            <button type="button" id="copy-email" class="ctrl-btn" data-i18n="contact.copy">Copiar</button>
+          </div>
+        </div>
+        <div class="contact-item">
+          <span class="mono contact-label" data-i18n="contact.domainLabel">DOMÍNIO</span>
+          <span class="mono contact-val">reneleon.com.br</span>
+        </div>
+        <div class="contact-item">
+          <span class="mono contact-label" data-i18n="contact.locationLabel">LOCALIZAÇÃO</span>
+          <span class="contact-val" data-i18n="contact.locationVal">Itapecerica da Serra, SP — Brasil (Atendimento Brasil &amp; Internacional)</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner mono">
+      <span>© <span id="year">2026</span> René León · Rene Leon Consultoria (RLI)</span>
+      <span class="shortcuts-hint" data-i18n="footer.shortcuts">Atalhos: [T] Tema · [L] Idioma · [P] Imprimir CV</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
